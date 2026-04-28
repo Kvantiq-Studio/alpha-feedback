@@ -1,0 +1,65 @@
+name: Weekly check-in
+description: Your structured weekly progress report. Open one per week, each Monday.
+title: "[Week N check-in] @your-handle"
+labels: ["type/checkin"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Once a week, take 5 minutes to fill this in. It's the single highest-signal artifact for us — it shows where the alpha is genuinely landing and where it isn't. The honest version is more useful than the polished version.
+
+  - type: input
+    id: week-number
+    attributes:
+      label: Which alpha week is this?
+      placeholder: Week 2
+    validations:
+      required: true
+
+  - type: input
+    id: submissions
+    attributes:
+      label: How many submissions did you complete this week?
+      placeholder: "7"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: challenges-attempted
+    attributes:
+      label: Which challenges did you attempt?
+      options:
+        - label: Quantum MaxCut Optimization
+        - label: VQE H2 Ground State
+        - label: QAOA Portfolio Selection
+        - label: Other (describe in notes)
+
+  - type: textarea
+    id: top-friction
+    attributes:
+      label: Top friction this week
+      description: One thing that wore on you the most. Even if you've already filed it as a Friction log, mention it here for the weekly view.
+    validations:
+      required: true
+
+  - type: textarea
+    id: worked-well
+    attributes:
+      label: One thing that worked well
+      description: Something the platform got right this week.
+    validations:
+      required: true
+
+  - type: textarea
+    id: would-change
+    attributes:
+      label: One thing you'd change
+      description: If you could change exactly one thing about Kvantiq Studio right now, what would it be? No solutions required — just the change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Open space for whatever didn't fit above.

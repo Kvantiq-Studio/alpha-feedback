@@ -1,0 +1,80 @@
+name: Bug report
+description: A reproducible bug in the alpha — something is broken or behaves differently than documented.
+title: "[Bug] "
+labels: ["type/bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file this. The more specific you can be, the faster we can fix it. If you're not sure whether something is a bug or a friction point, file it as Friction — we'll re-categorize during triage.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug — what you saw vs what you expected.
+      placeholder: When I clicked Submit on the QAOA challenge, the page reloaded but my submission didn't appear in the list.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Number them 1, 2, 3 so we can replicate.
+      placeholder: |
+        1. Go to /challenges/quantum-maxcut
+        2. Click "Submit solution"
+        3. Paste my code, click Submit
+        4. Page reloads, no submission row appears
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did this happen?
+      options:
+        - Web — Chrome / Brave / Edge (Chromium)
+        - Web — Firefox
+        - Web — Safari
+        - CLI
+        - Documentation
+        - Other (describe in Notes below)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      description: Honest severity helps us prioritize. Don't downplay; don't inflate.
+      options:
+        - Critical — I can't use the platform at all
+        - Major — A specific flow is broken; I can work around it
+        - Minor — Something looks or behaves wrong but doesn't block me
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS + browser version, or CLI version (`kvantiq --version`).
+      placeholder: macOS 14.4 · Brave 1.65.x · or kvantiq-cli 0.1.0-alpha.1
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes, screenshots, console logs
+      description: Anything else that helps. Drag images directly into this textarea.
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm before submitting
+      options:
+        - label: I searched existing issues and this isn't a duplicate.
+          required: true
+        - label: I've redacted any sensitive data (tokens, personal info) from logs and screenshots.
+          required: true

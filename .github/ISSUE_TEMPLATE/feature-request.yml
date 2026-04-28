@@ -1,0 +1,44 @@
+name: Feature request
+description: A capability you want the alpha to have that it doesn't yet.
+title: "[Feature] "
+labels: ["type/feature", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lead with the problem, not the solution. We're more likely to ship something useful if we understand the underlying need than if we implement a specific button you described.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation in your words. Avoid prescribing a solution here.
+      placeholder: |
+        When I'm iterating on a QAOA solution, I often want to compare two of my own submissions side-by-side to see what changed in the score. Right now I have to open them in two tabs and eyeball it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution (optional)
+      description: If you have an idea for how to address this, share it. We may pick it up, modify it, or take a different angle.
+
+  - type: textarea
+    id: why-now
+    attributes:
+      label: Why does this matter for alpha?
+      description: Optional — does this block your testing? Would it unlock something specific?
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Rough scope guess
+      description: A wild guess is fine — helps us with triage. Don't sweat accuracy.
+      options:
+        - Small — a single page tweak
+        - Medium — a new section or flow
+        - Large — a new subsystem or major feature
+        - I have no idea
+    validations:
+      required: true

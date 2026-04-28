@@ -1,0 +1,62 @@
+name: Friction log
+description: Something is technically working, but it's harder, slower, or more confusing than it should be.
+title: "[Friction] "
+labels: ["type/friction", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Friction logs are gold. They catch the stuff that's not "broken" but is silently wearing down the experience. Be unfiltered — first reactions matter more than polished critique.
+
+  - type: textarea
+    id: trying-to-do
+    attributes:
+      label: What were you trying to do?
+      description: One sentence about the goal.
+      placeholder: I was trying to find out if my last submission used GPU or CPU simulation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-got-in-the-way
+    attributes:
+      label: What got in the way?
+      description: Be specific. "It was confusing" is less useful than "I expected the backend to be in the submission card but it was buried in the score detail page."
+      placeholder: |
+        I expected the backend to show on the submission card. Instead I had to click into Score detail, scroll down, and parse the runtime metadata.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where in the product?
+      options:
+        - Account / signup / onboarding
+        - Browsing challenges
+        - Reading challenge brief
+        - Submitting a solution
+        - Looking at submission results
+        - Leaderboard
+        - CLI
+        - Documentation
+        - Other (describe in What got in the way)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How much did it slow you down?
+      options:
+        - Blocked me — I gave up or worked around it
+        - Annoyed me — I got there but it took longer than it should
+        - Noticed it — small papercut, easy to live with
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-expected
+    attributes:
+      label: What did you expect instead?
+      description: Optional — if you have a clear mental model of the "right" behavior, share it. If not, leave blank.

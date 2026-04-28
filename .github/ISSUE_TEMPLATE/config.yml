@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Slack — realtime conversation
+    url: https://kvantiq.studio/alpha-slack
+    about: For half-formed thoughts, quick reactions, peer support — anything too small for an issue.
+  - name: Documentation
+    url: https://kvantiq.studio/docs
+    about: Check whether your question is already answered before opening an issue.
+  - name: Direct message Rune
+    url: https://kvantiq.studio/alpha-slack
+    about: Sensitive feedback, security issues, anything you'd rather not put in public — DM @rune in Slack.
