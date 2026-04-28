@@ -6,7 +6,7 @@
 
 - [ ] Activated my account from the welcome email
 - [ ] Logged into the platform at https://kvantiq.studio
-- [ ] Joined the Slack workspace at https://kvantiq.studio/alpha-slack
+- [ ] Joined the Slack workspace at https://join.slack.com/t/kvantiqstudioaps/shared_invite/zt-3wviaeujk-RL8YucGXjdOI13g3xur5Pg
 - [ ] Said hello in `#alpha-feedback` (one sentence is fine)
 - [ ] Read the alpha welcome README in this repo
 

@@ -38,7 +38,7 @@ Every issue you open and PR you comment on is a public, queryable record of your
 
 - **Platform:** https://kvantiq.studio
 - **Documentation:** https://kvantiq.studio/docs
-- **Slack:** https://kvantiq.studio/alpha-slack
+- **Slack:** https://join.slack.com/t/kvantiqstudioaps/shared_invite/zt-3wviaeujk-RL8YucGXjdOI13g3xur5Pg
 - **Email Rune directly:** rune@kvantiq.studio
 
 ## License
